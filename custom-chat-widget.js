@@ -1,6 +1,6 @@
 window.addEventListener('load', function() {
   // Shvasa One pages use their own WhatsApp button (shvasa-one-whatsapp.js), so this widget is not added there.
-  const SKIP_PATHS = ['/online-yoga-classes-india', '/online-yoga-classes-india-copy'];
+  const SKIP_PATHS = ['/online-yoga-classes-india', '/online-yoga-classes-india-copy', '/online-pranayama-classes', '/online-pranayama-classes-copy'];
   const currentPath = window.location.pathname.replace(/\/+$/, ''); // ignore trailing slash
   if (SKIP_PATHS.includes(currentPath)) return;
 
