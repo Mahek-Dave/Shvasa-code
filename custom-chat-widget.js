@@ -128,7 +128,7 @@ window.addEventListener('load', function() {
                 position: relative;
             }
             
-            .shvasa-logo {
+            . {
             		width: 100%;
                 height: 100%;
             }
@@ -306,7 +306,7 @@ window.addEventListener('load', function() {
                 <div class="modal-header">
                     <div class="header-content">
                         <div class="team-avatar">
-                            <img src="https://cdn.prod.website-files.com/67691f03eb5bfa3289b3daed/69a68ca3ab3570d1160dc700_fb9668f8fec6dfacf41fb63d39250981_Shvasa-Logo-Plain.avif" class="shvasa-logo"></img>
+                            <img src="https://cdn.prod.website-files.com/67691f03eb5bfa3289b3daed/69a68ca3ab3570d1160dc700_fb9668f8fec6dfacf41fb63d39250981_Shvasa-Logo-Plain.avif" alt="shvasa-logo" class="shvasa-logo"></img>
                             <span class="online-indicator"></span>
                         </div>
                         <div class="team-info">
